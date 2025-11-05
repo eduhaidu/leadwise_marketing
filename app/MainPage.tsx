@@ -45,7 +45,7 @@ export default function Example() {
           </div>
           <div className="hidden lg:flex lg:gap-x-12">
             {navigation.map((item) => (
-              <a key={item.name} href={item.href} className="text-sm/6 font-bold text-gray-800 hover:text-white hover:underline">
+              <a key={item.name} href={item.href} className="text-sm/6 font-bold text-gray-200 hover:text-white hover:underline transition-colors">
                 {item.name}
               </a>
             ))}
@@ -92,10 +92,10 @@ export default function Example() {
         </Dialog>
       </header>
 
-      <div className="relative isolate px-6 pt-14 lg:px-8 bg-[#89CFF0]">
+      <div className="relative isolate px-6 pt-14 lg:px-8 bg-slate-900">
         <div
           aria-hidden="true"
-          className="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80 bg-sky-300"
+          className="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80"
         >
           <div
             style={{
@@ -109,28 +109,28 @@ export default function Example() {
          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
             <div className="lg:pr-8">
           <div className="text-left">
-            <h1 className="text-5xl font-semibold tracking-tight text-balance text-gray-900 sm:text-7xl">
+            <h1 className="text-5xl font-semibold tracking-tight text-balance text-white sm:text-7xl">
               Prima agenție de TikTok Marketing din Maramureș!
             </h1>
-            <p className="mt-8 text-lg font-medium text-pretty text-gray-600 sm:text-xl/6">
+            <p className="mt-8 text-lg font-medium text-pretty text-gray-300 sm:text-xl/6">
                 Hai să-ți punem brandul în feed-ul tuturor!
             </p>
             <div className="mt-10 flex items-center justify-left gap-x-6">
               <a
                 href="#"
-                className="rounded-md bg-indigo-500 px-3.5 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-indigo-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500"
+                className="rounded-md bg-gray-900 border border-lime-500 px-3.5 py-2.5 text-sm font-semibold text-lime-500 shadow-xs hover:bg-lime-400 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lime-500 focus:outline-none focus:ring-0 transition-colors"
               >
                 Contactează-ne!
               </a>
-              <a href="#" className="text-sm/6 font-semibold text-indigo-500 hover:underline">
+              <a href="#" className="text-sm/6 font-semibold text-lime-400 hover:text-lime-300 hover:underline transition-colors">
                 Află mai multe <span aria-hidden="true">→</span>
               </a>
             </div>
           </div>
           </div>
           <aside className='mt-8 lg:mt-0'>
-            <div className='rounded-2xl bg-white/5 p-6 sm:p-8'>
-            <div className='mt-15 h-40 rounded-lg bg-white/10 flex items-center justify-center text-sm text-gray-600'>
+            <div className='rounded-2xl bg-gray-800/50 p-6 sm:p-8 border border-gray-700/50'>
+            <div className='mt-15 h-40 rounded-lg flex items-center justify-center'>
                 <img src="./cata.png" alt="Poza cu cata xdd" className='w-auto h-[800px] object-contain'  />
             </div>
             </div>
@@ -139,7 +139,7 @@ export default function Example() {
         </div>
         <div
           aria-hidden="true"
-          className="absolute inset-x-0 top-[calc(100%-13rem)] -z-10 transform-gpu overflow-hidden blur-3xl sm:top-[calc(100%-30rem)] bg-sky-200"
+          className="absolute inset-x-0 top-[calc(100%-13rem)] -z-10 transform-gpu overflow-hidden blur-3xl sm:top-[calc(100%-30rem)]"
         >
           <div
             style={{
@@ -154,8 +154,8 @@ export default function Example() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
                 <div className="lg:pr-8">
                     <div className="text-left">
-                        <h2 className="text-3xl font-semibold text-gray-900">Despre noi</h2>
-                        <p className="mt-4 text-lg text-gray-600">
+                        <h2 className="text-3xl font-semibold text-white">Despre noi</h2>
+                        <p className="mt-4 text-lg text-gray-300">
                             Suntem o agenție de marketing specializată în TikTok, dedicată să ajute brandurile să își crească vizibilitatea și să ajungă la publicul țintă prin conținut creativ și campanii inovatoare.
                         </p>
                     </div>
@@ -166,8 +166,8 @@ export default function Example() {
             {/* Services section */}
                 <div className="lg:pr-8">
                     <div className="text-left">
-                        <h2 className="text-3xl font-semibold text-gray-900">Serviciile Noastre</h2>
-                        <p className="mt-4 text-lg text-gray-600">
+                        <h2 className="text-3xl font-semibold text-white">Serviciile Noastre</h2>
+                        <p className="mt-4 text-lg text-gray-300">
                             Ce oferim:
                         </p>
                         <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2">
@@ -175,7 +175,7 @@ export default function Example() {
                                 <ServiceCard key={index} title={service.title} description={service.description} />
                             ))}
                         </div>
-                        <p className="mt-4 text-lg text-gray-600">
+                        <p className="mt-4 text-lg text-gray-300">
                             Fiecare serviciu este personalizat pentru a se potrivi nevoilor specifice ale afacerii tale, asigurându-ne că obții cele mai bune rezultate posibile.
                         </p>
                     </div>
@@ -183,27 +183,25 @@ export default function Example() {
         </section>
         <section id="contact" className='mx-auto max-w-7xl py-32 sm:py-48 lg:py-56'>
             {/* Contact section */}
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
                 <div className="lg:pr-8">
                     <div className="text-left">
-                        <h2 className="text-3xl font-semibold text-gray-900">Contactează-ne</h2>
-                        <p className="mt-4 text-lg text-gray-600">
+                        <h2 className="text-3xl font-semibold text-white">Contactează-ne</h2>
+                        <p className="mt-4 text-lg text-gray-300">
                             Ești gata să îți duci brandul la următorul nivel? Contactează-ne astăzi pentru a discuta cum putem colabora pentru a-ți atinge obiectivele de marketing.
                         </p>
                         <div className="mt-10">
                             <ContactUsForm />
                         </div>
                     </div>
-                </div>
-            </div>
+                </div>   
         </section>
         <section id="team" className='mx-auto max-w-7xl py-32 sm:py-48 lg:py-56'>
             {/* Team section */}
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
                 <div className="lg:pr-8">
                     <div className="text-left">
-                        <h2 className="text-3xl font-semibold text-gray-900">Meet the Team</h2>
-                        <p className="mt-4 text-lg text-gray-600">
+                        <h2 className="text-3xl font-semibold text-white">Meet the Team</h2>
+                        <p className="mt-4 text-lg text-gray-300">
                             Echipa noastră este formată din profesioniști pasionați de marketing digital, creatori de conținut și dezvoltatori web, toți dedicați să ofere rezultate excepționale clienților noștri.
                         </p>
                     </div>
