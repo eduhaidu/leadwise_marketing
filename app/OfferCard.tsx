@@ -1,10 +1,11 @@
 'use client'
 
-export default function OfferCard({title, description}: {title: string, description: Array<string>}) {
+export default function OfferCard({title, price, description}: {title: string, price: number, description: Array<string>}) {
     return (
 <div className="w-full bg-gray-800 border border-gray-700 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
         <div className="p-4 bg-gray-800 rounded-lg md:p-8">
             <h2 className="mb-5 text-2xl font-extrabold tracking-tight text-white">{title}</h2>
+            <p className="mb-5 text-lg font-semibold text-lime-400">€{price.toFixed(2)}</p>
             {/* List */}
             <ul role="list" className="space-y-4 text-gray-300">
                 {description.map((desc, index) => (
