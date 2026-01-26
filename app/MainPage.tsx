@@ -89,7 +89,7 @@ export default function Example() {
               <h1 className="text-5xl font-semibold tracking-tight text-balance text-white sm:text-7xl">
                 Transformă-ți Brandul într-un
               </h1>
-              <h1 className="text-5xl font-semibold tracking-tight text-balance text-cyan-400 sm:text-7xl">Lider de Piață</h1>
+                <h1 className="text-5xl font-semibold tracking-tight text-balance text-cyan-400 sm:text-7xl drop-shadow-[0_0_15px_rgba(34,211,238,0.5)]">Lider de Piață</h1>
             </ScrollFade>
             <ScrollFade direction="up" delay={0.2}>
               <p className="mt-8 text-lg font-medium text-pretty text-gray-300 sm:text-xl/6">
@@ -150,7 +150,7 @@ export default function Example() {
                         </p>
                         <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2">
                             {services.map((service, index) => (
-                                <ServiceCard key={index} title={service.title} description={service.description} />
+                                <ServiceCard key={index} title={service.title} description={service.description} icon={service.icon} />
                             ))}
                         </div>
                         <p className="mt-4 text-lg text-gray-300">
