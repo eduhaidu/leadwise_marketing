@@ -69,7 +69,14 @@ export default function Example() {
         </Dialog>
       </header>
 
-      <div className="relative isolate px-6 pt-14 lg:px-8 bg-[#1a2e4a]">
+      <div className="relative isolate px-6 pt-14 lg:px-8 animated-gradient-bg">
+        {/* Floating particles/orbs */}
+        <div className="absolute inset-0 -z-10 overflow-hidden">
+          <div className="absolute top-20 left-[10%] w-72 h-72 bg-cyan-500/10 rounded-full blur-3xl animate-float"></div>
+          <div className="absolute top-40 right-[15%] w-96 h-96 bg-blue-500/10 rounded-full blur-3xl animate-float-delay-1"></div>
+          <div className="absolute bottom-20 left-[20%] w-80 h-80 bg-indigo-500/10 rounded-full blur-3xl animate-float-delay-2"></div>
+        </div>
+        
         <div
           aria-hidden="true"
           className="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80"
