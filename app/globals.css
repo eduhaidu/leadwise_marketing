@@ -93,20 +93,28 @@ body {
   animation-delay: 0.5s;
 }
 
-/* Animated gradient background */
-@keyframes gradient-shift {
+/* Static gradient background */
+.static-gradient-bg {
+  background: linear-gradient(90deg, #0008ff 0%, #00e1ff 100%);
+}
+
+/* Floating capsule animation */
+@keyframes float-rotate {
   0%, 100% {
-    background-position: 0% 50%;
+    transform: translateY(0px) rotate(0deg);
   }
   50% {
-    background-position: 100% 50%;
+    transform: translateY(-30px) rotate(10deg);
   }
 }
 
-.animated-gradient-bg {
-  background: linear-gradient(-45deg, #1a2e4a, #0f172a, #1e3a5f, #0a192f);
-  background-size: 400% 400%;
-  animation: gradient-shift 15s ease infinite;
+.animate-capsule {
+  animation: float-rotate 8s ease-in-out infinite;
+}
+
+.animate-capsule-delay {
+  animation: float-rotate 10s ease-in-out infinite;
+  animation-delay: 2s;
 }
 
 /* Floating particles animation */
